@@ -33,6 +33,12 @@ see [Limenko core](#limenko-core).
 
 ## History
 
+* **20261212** (`releases/Arcade-Vamphalf_20261212.rbf`, `releases/Arcade-Limenko_20261212.rbf`)
+  * MiSTer framework (`sys/`) updated to the current template in both cores: `hps_io`'s analog
+    triggers and optional force feedback, the triple-buffered `arcade_video` fix, registered analog
+    audio pins
+  * No core changes
+
 * **20261013** (`releases/Arcade-Limenko_20261013.rbf`)
   * New core, Limenko Power System 2: Dynamite Bomber, Legend of Heroes, Super Bubble 2003 (two sets),
     To Heart House, Spotty ([Limenko core](#limenko-core))
